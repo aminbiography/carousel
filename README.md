@@ -1,7 +1,3 @@
-**Live URL:** https://aminbiography.github.io/carousel/
-
----
-
 # JavaScript Image Carousel
 
 A simple image carousel project built with HTML, CSS, and vanilla JavaScript. This project demonstrates how to create an automatic image slideshow by dynamically changing image sources using JavaScript.
