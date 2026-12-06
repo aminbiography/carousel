@@ -1,3 +1,8 @@
+<h1 align="center">aminbiograph | Repository No. 10</h1>
+<p align="center">Reference-Based Development</p>
+
+---
+
 # JavaScript Image Carousel     
 
 A simple image carousel project built with HTML, CSS, and vanilla JavaScript. This project demonstrates how to create an automatic image slideshow by dynamically changing image sources using JavaScript.
